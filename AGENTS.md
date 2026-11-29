@@ -20,7 +20,7 @@ Instructions for AI agents (Claude, Codex, Copilot) working on this repo. Human-
 | | Path |
 |---|---|
 | Website clone (this repo) | `E:\02_Projects\CampD\CampD-Website` |
-| SPT pack clone (source) | `D:\My Documents\Projects\Games\Tarkov\CampD SPT Pack` (not yet moved to E:) |
+| SPT pack clone (source) | `E:\02_Projects\CampD\CampD-Website-SPT` (folder name differs from the repo name; read its `AGENTS.md`) |
 
 ## SPT pack pipeline (two repos, on purpose)
 
